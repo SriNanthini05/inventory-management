@@ -17,6 +17,9 @@ public_html/hot
 
 storage/*.key
 .env
+env.txt
+.env.*
+!.env.example
 Homestead.yaml
 Homestead.json
 /.vagrant
